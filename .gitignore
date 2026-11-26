@@ -1,0 +1,5 @@
+.env
+--pycache--/
+*.py[cod]
+fast/
+.pytest_cache/

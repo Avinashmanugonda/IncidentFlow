@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+alembic
+python-dotenv
+python-jose[cryptography]
+pwdlib[argon2]
+pytest
+httpx
